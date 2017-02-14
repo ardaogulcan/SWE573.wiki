@@ -13,3 +13,5 @@ After account creation, an APP should be created and API Key and Access Tokens s
 * Fill out the necessary informations and create an App
 * If App successfully created, you should see the API Key and Access Token in API section
 
+## Table Of Contents
+* [Search](https://github.com/ardaogulcan/SWE573/wiki/The-MovieDB-API---Search)
