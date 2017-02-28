@@ -55,3 +55,8 @@ There are 3 types of users in TweetBoard;
  * RESTFUL API should be written in NodeJS / Express framework.
  * NoSQL database should be used for data storage
  * Client Web application should be written with React considering responsive approach.
+
+## Mockups
+We will be using Marvelapp for prototyping. 
+
+https://marvelapp.com/fad641g/screen/25359830
