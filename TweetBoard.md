@@ -12,8 +12,8 @@ There are 3 types of users in TweetBoard;
 ### Functional Requirements
 
  #### Common User Requirements (Both Admin and Non-admin users)
-  * Users should be able to edit their profile information
-  * Users should be able to delete their profile
+  * Users should be able to edit their profile information.
+  * Users should be able to delete their profile.
 
  #### Admin User Requirements
   * A super admin should be automatically created upon application install.
@@ -31,7 +31,7 @@ There are 3 types of users in TweetBoard;
    * User should be able to search for box in board by name or keyword.
   * User should be able to share his board with anyone by using TweetBoard username or email.
    * User should be able to edit privileges of other users for his shared board.
-   * Share invitations send by mail should be deactivated after. 24 hours if not activated.
+   * Share invitations send by mail should be deactivated after 24 hours if not activated.
    * If board is shared with non user they may view board in observer mode.
    * If board is shared with user, they may add board to their boards so they can modify board if have required privileges.
   * User should be able create, edit, delete custom box in board.
@@ -50,3 +50,8 @@ There are 3 types of users in TweetBoard;
   * Observers should be able to query and view public dashboards.
   * Observes should be able to view private boards that are shared with them.
   
+### Non-Functional Requirements
+ * System should be designed as a client server application.
+ * RESTFUL API should be written in NodeJS / Express framework.
+ * NoSQL database should be used for data storage
+ * Client Web application should be written with React considering responsive approach.
