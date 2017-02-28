@@ -3,7 +3,7 @@ TweetBoard is an easy to use web application to create and share interactive boa
 
 ## Software Requirements
 There are 3 types of users in TweetBoard;
-* **Admins** Manage users
+* **Admins** - Manage users
  * Super Admin
  * Regular Admin
 * **Users** - Application Users
