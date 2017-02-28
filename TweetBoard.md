@@ -11,7 +11,7 @@ There are 3 types of users in TweetBoard;
 
 ### Functional Requirements
 
-   **Common User Requirements (Both Admin and Non-admin users)**
+    **Common User Requirements (Both Admin and Non-admin users)**
   * Users should be able to edit their profile information.
   * Users should be able to delete their profile.
 
