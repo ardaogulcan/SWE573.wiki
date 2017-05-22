@@ -40,7 +40,6 @@ There are 3 types of users in TweetBoard;
     * User should be able to set refresh interval for box.
    * Box should have name.
    * Box may have keywords.
-   * Box may be scaled and positioned freely in board.
 
  #### Observer Requirements
   * All non-logged in visitors considered to be an observer.
